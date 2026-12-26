@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "ar": "تحليل نصوص الإعلانات",
+    "en": "Ad Text Analysis",
+    "status": "specified"
+  },
+  {
+    "id": 2,
+    "ar": "تحليل الصور الإعلانية",
+    "en": "Ad Image Analysis",
+    "status": "specified"
+  },
+  {
+    "id": 3,
+    "ar": "تحليل مقاطع الفيديو الإعلانية",
+    "en": "Ad Video Analysis",
+    "status": "specified"
+  },
+  {
+    "id": 4,
+    "ar": "تحليل الانفعالات العاطفية",
+    "en": "Emotional Impact Analysis",
+    "status": "specified"
+  },
+  {
+    "id": 5,
+    "ar": "توليد اقتراحات نصوص إعلانية ذكية",
+    "en": "AI Copy Suggestions",
+    "status": "specified"
+  },
+  {
+    "id": 6,
+    "ar": "مقارنة أداء الإعلان مع إعلانات السوق",
+    "en": "Market Benchmarking",
+    "status": "specified"
+  },
+  {
+    "id": 7,
+    "ar": "تحليل الجمهور المستهدف تلقائيًا",
+    "en": "Auto Audience Profiling",
+    "status": "specified"
+  },
+  {
+    "id": 8,
+    "ar": "لوحة تحكم تحليلية تفاعلية",
+    "en": "Interactive Analytics Dashboard",
+    "status": "specified"
+  },
+  {
+    "id": 9,
+    "ar": "سجل تحليلي للإعلانات",
+    "en": "Ad Analysis History Log",
+    "status": "specified"
+  },
+  {
+    "id": 10,
+    "ar": "نظام تنبيه ذكي للتحسين الفوري",
+    "en": "Smart Alert System for Optimization",
+    "status": "specified"
+  },
+  {
+    "id": 11,
+    "ar": "محرك اقتراح توقيت النشر الذكي",
+    "en": "Smart Ad Timing Suggestion Engine",
+    "status": "specified"
+  },
+  {
+    "id": 12,
+    "ar": "تحليل توافق الإعلان مع الهوية البصرية للعلامة",
+    "en": "Brand Visual Identity Compatibility Check",
+    "status": "specified"
+  },
+  {
+    "id": 13,
+    "ar": "نظام تعلُّم ذاتي لتحسين الأداء بمرور الوقت",
+    "en": "Self-Learning System for Continuous Optimization",
+    "status": "specified"
+  },
+  {
+    "id": 14,
+    "ar": "فحص تلقائي لحقوق الصور والمحتوى الإعلاني",
+    "en": "Automated Content Copyright Checker",
+    "status": "specified"
+  },
+  {
+    "id": 15,
+    "ar": "توليد نسخ إعلانية متعددة اللغات تلقائيًا",
+    "en": "Automatic Multilingual Ad Copy Generation",
+    "status": "specified"
+  },
+  {
+    "id": 16,
+    "ar": "تحليل لهجة الإعلان ونبرة الخطاب",
+    "en": "Ad Tone and Voice Analysis",
+    "status": "specified"
+  },
+  {
+    "id": 17,
+    "ar": "كشف التحيّزات اللغوية أو الثقافية في الإعلان",
+    "en": "Detection of Linguistic and Cultural Biases in Ads",
+    "status": "specified"
+  },
+  {
+    "id": 18,
+    "ar": "اختبار فعالية العنوان الإعلاني A/B تلقائيًا",
+    "en": "Automated A/B Testing for Ad Headlines",
+    "status": "specified"
+  },
+  {
+    "id": 19,
+    "ar": "كشف التعارض بين الصورة والنص في الإعلان",
+    "en": "Visual-Textual Conflict Detection in Ads",
+    "status": "specified"
+  },
+  {
+    "id": 20,
+    "ar": "قياس احتمالية التحويل",
+    "en": "Conversion Likelihood Score Estimation",
+    "status": "specified"
+  },
+  {
+    "id": 21,
+    "ar": "توليد وصف فيديو إعلاني تلقائيًا من الصورة والنص",
+    "en": "Automatic Video Ad Script Generation from Image and Text",
+    "status": "specified"
+  },
+  {
+    "id": 22,
+    "ar": "تحليل مدى وضوح الدعوة إلى الإجراء (CTA)",
+    "en": "Call-To-Action (CTA) Clarity Analysis",
+    "status": "specified"
+  },
+  {
+    "id": 23,
+    "ar": "تحليل مدى توافق الإعلان مع معايير كل منصة",
+    "en": "Platform Compliance Check for Meta, Google, TikTok, etc.",
+    "status": "specified"
+  },
+  {
+    "id": 24,
+    "ar": "تحليل توقيت النشر المثالي للإعلان",
+    "en": "Optimal Ad Posting Time Analysis",
+    "status": "specified"
+  },
+  {
+    "id": 25,
+    "ar": "التقييم التلقائي لجاذبية الصورة الإعلانية",
+    "en": "Automated Visual Attractiveness Scoring for Ad Images",
+    "status": "specified"
+  },
+  {
+    "id": 26,
+    "ar": "توليد اقتراحات لعناصر التصميم بناءً على النص الإعلاني",
+    "en": "AI-Driven Design Element Suggestions Based on Ad Text",
+    "status": "specified"
+  },
+  {
+    "id": 27,
+    "ar": "التنبؤ بالمحتوى الأنسب حسب هدف الحملة",
+    "en": "Predictive Content Type Recommendation Based on Campaign Goal",
+    "status": "specified"
+  },
+  {
+    "id": 28,
+    "ar": "تقييم مدى ملاءمة الإعلان للعلامة التجارية",
+    "en": "Brand Consistency Check for Ad Content",
+    "status": "specified"
+  },
+  {
+    "id": 29,
+    "ar": "تحليل توافق الإعلان مع الثقافة المحلية للجمهور المستهدف",
+    "en": "Cultural Fit Analysis for Target Audience",
+    "status": "specified"
+  },
+  {
+    "id": 30,
+    "ar": "قياس مستوى وضوح الرسالة التسويقية في الإعلان",
+    "en": "Marketing Message Clarity Scoring",
+    "status": "specified"
+  },
+  {
+    "id": 31,
+    "ar": "مؤشر الثقة العالمي للإعلانات (GATI)",
+    "en": "Global Ad Trust Index (GATI)",
+    "status": "specified"
+  },
+  {
+    "id": 32,
+    "ar": "نظام الإنذار المبكر للإعلانات الضارة اجتماعيًا أو نفسيًا",
+    "en": "Early Warning System for Socially and Psychologically Harmful Ads",
+    "status": "specified"
+  },
+  {
+    "id": 33,
+    "ar": "مرصد الذكاء الاصطناعي العالمي للإعلانات الرقمية (GAIA Observatory)",
+    "en": "Global AI Observatory for Digital Advertising (GAIA Observatory)",
+    "status": "specified"
+  },
+  {
+    "id": 34,
+    "ar": "نظام التصنيف الدولي الأخلاقي للإعلانات (EACE)",
+    "en": "Ethical Ad Certification Engine (EACE)",
+    "status": "specified"
+  },
+  {
+    "id": 35,
+    "ar": "نظام التصنيف الأمني للإعلانات (AdSec Shield)",
+    "en": "AdSec Shield – Security Classification for Ads",
+    "status": "specified"
+  },
+  {
+    "id": 36,
+    "ar": "نظام توثيق الحملات الوطنية والإعلانات الرسمية (GovAd Authenticator)",
+    "en": "GovAd Authenticator – National & Official Ad Verification System",
+    "status": "specified"
+  },
+  {
+    "id": 37,
+    "ar": "نظام الإضافة الذكية الشاملة لتقييم الإعلانات",
+    "en": "Universal Smart Ad Evaluation Plug-in",
+    "status": "specified"
+  },
+  {
+    "id": 38,
+    "ar": "منصة المطورين المفتوحة لتوسيع قدرات المنصة (AdIntel Developer Hub)",
+    "en": "AdIntel Developer Hub – Open Platform for Developer Integrations",
+    "status": "specified"
+  },
+  {
+    "id": 39,
+    "ar": "نظام أرشفة وتحليل تاريخ الإعلانات (AHIS)",
+    "en": "Ad History Intelligence System (AHIS)",
+    "status": "specified"
+  },
+  {
+    "id": 40,
+    "ar": "النظام التنبؤي العالمي لتأثير الإعلان قبل نشره (PAIP)",
+    "en": "Pre-Ad Impact Predictor (PAIP)",
+    "status": "specified"
+  },
+  {
+    "id": 41,
+    "ar": "نظام التوصية بأفضل المواقع والحسابات لنشر الإعلان (APO)",
+    "en": "Ad Placement Optimizer (APO)",
+    "status": "specified"
+  },
+  {
+    "id": 42,
+    "ar": "نظام الكشف التلقائي عن الإعلانات الموجهة ضد الأمن الوطني أو القيم المجتمعية (NISD)",
+    "en": "National Integrity & Security Detection Engine (NISD)",
+    "status": "specified"
+  },
+  {
+    "id": 43,
+    "ar": "نظام مراقبة التأثير العابر للحدود في الإعلانات الرقمية (CBAIM)",
+    "en": "Cross-Border Ad Influence Monitor (CBAIM)",
+    "status": "specified"
+  },
+  {
+    "id": 44,
+    "ar": "نظام تقييم تفاعل الجمهور المباشر مع الإعلانات (RTEA)",
+    "en": "Real-Time Audience Engagement Analyzer (RTEA)",
+    "status": "specified"
+  },
+  {
+    "id": 45,
+    "ar": "نظام الإنصاف الإعلاني لرصد التحيّزات والتمييز في الإعلانات (AFBD)",
+    "en": "Ad Fairness & Bias Detection Engine (AFBD)",
+    "status": "specified"
+  },
+  {
+    "id": 46,
+    "ar": "نظام التحليل السيكولوجي العميق لأسلوب الإعلان وتأثيره النفسي (PAPA Engine)",
+    "en": "Psychological Ad Pattern Analyzer (PAPA Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 47,
+    "ar": "نظام استكشاف الاتجاهات الإعلانية الصاعدة قبل ظهورها (Ad Trend Forensics - ATF)",
+    "en": "Ad Trend Forensics – Predictive Insight Engine",
+    "status": "specified"
+  },
+  {
+    "id": 48,
+    "ar": "نظام تقييم مستوى الشفافية والمصداقية في الإعلانات (ATCS)",
+    "en": "Ad Transparency & Credibility Score (ATCS)",
+    "status": "specified"
+  },
+  {
+    "id": 49,
+    "ar": "نظام الكشف عن الإعلانات المتنكرة والمموّهة (DADS)",
+    "en": "Disguised Ad Detection System (DADS)",
+    "status": "specified"
+  },
+  {
+    "id": 50,
+    "ar": "نظام الكشف عن الحملات الإعلانية الزائفة أو المدفوعة من كيانات وهمية (FCEE)",
+    "en": "Fake Campaign Exposure Engine (FCEE)",
+    "status": "specified"
+  },
+  {
+    "id": 51,
+    "ar": "نظام تحليل الإعلانات المستهدِفة للأطفال والتأكد من توافقها مع المعايير التربوية والأخلاقية (CADA Engine)",
+    "en": "Child-Appropriate Ad Detector & Analyzer (CADA Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 52,
+    "ar": "نظام تحليل لهجة الإعلان وأسلوبه العاطفي ومدى توافقه مع ثقافة الجمهور المستهدف (CTM Engine)",
+    "en": "Cultural & Tone Matching Engine (CTM)",
+    "status": "specified"
+  },
+  {
+    "id": 53,
+    "ar": "نظام الكشف عن استخدام الرموز والإشارات المخفية في الإعلانات لأغراض غير معلنة (SPD)",
+    "en": "Symbolic Pattern Detector (SPD)",
+    "status": "specified"
+  },
+  {
+    "id": 54,
+    "ar": "نظام اكتشاف وتقييم الحملات الإعلانية المستنسخة أو المقلدة من حملات سابقة (CAS)",
+    "en": "Clone Ad Scanner (CAS)",
+    "status": "specified"
+  },
+  {
+    "id": 55,
+    "ar": "نظام الاستشعار الكمومي المبكر لتحولات الرأي العام الإعلاني (QSR)",
+    "en": "Quantum Sentiment Radar (QSR)",
+    "status": "specified"
+  },
+  {
+    "id": 56,
+    "ar": "النظام الكمومي للكشف الاستباقي عن الحملات المؤثرة في الأمن المجتمعي (QSICS)",
+    "en": "Quantum Societal Impact Campaign Scanner (QSICS)",
+    "status": "specified"
+  },
+  {
+    "id": 57,
+    "ar": "محرك المعالجة الكمومية متعددة الثقافات للإعلانات العالمية (QMAP Engine)",
+    "en": "Quantum Multicultural Ad Processor (QMAP Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 58,
+    "ar": "وحدة الكشف الكمومي لأثر الإعلانات على السلوك الاستهلاكي المستقبلي (QFBI)",
+    "en": "Quantum Forecast of Behavioral Influence (QFBI)",
+    "status": "specified"
+  },
+  {
+    "id": 59,
+    "ar": "المحلل الكمومي لمصداقية المؤثرين في الحملات الإعلانية (QICV Engine)",
+    "en": "Quantum Influencer Credibility Verifier (QICV Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 60,
+    "ar": "النظام الكمومي لتوزيع الإعلانات عبر الزمن والسياق المثالي (QADP Engine)",
+    "en": "Quantum Ad Distribution Platform (QADP Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 61,
+    "ar": "الموزع الكمومي التكيفي للإعلانات حسب السياق السياسي والاقتصادي (Q-ASE Distributor)",
+    "en": "Quantum Adaptive Socioeconomic Ad Distributor (Q-ASE)",
+    "status": "specified"
+  },
+  {
+    "id": 62,
+    "ar": "موزع كمومي قائم على الشيفرات السلوكية للمستخدمين (QBCD Engine)",
+    "en": "Quantum Behavioral Code Distributor (QBCD Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 63,
+    "ar": "موزع كمومي متزامن مع الذكاء العاطفي اللحظي (QREM Engine - Quantum Real-time Emotional Matching)",
+    "en": "Quantum Real-time Emotional Matching (QREM Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 64,
+    "ar": "موزع كمومي استباقي لنوايا الشراء المتذبذبة (QIPT Engine - Quantum Intent Prediction Trigger)",
+    "en": "Quantum Intent Prediction Trigger (QIPT Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 65,
+    "ar": "نظام التداخل الكمومي الجماهيري لتحديد الإعلان الأمثل (QCIM Engine - Quantum Crowd Interference Matching)",
+    "en": "Quantum Crowd Interference Matching (QCIM Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 66,
+    "ar": "محرك التوزيع الكمومي وفق التردد الجمعي المجتمعي (QCPD Engine - Quantum Collective Pattern Distributor)",
+    "en": "Quantum Collective Pattern Distributor (QCPD Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 67,
+    "ar": "نظام النشر الكمومي المعتمد على الأنماط الزمنية التاريخية (QHTP Engine - Quantum Historical Timing Pattern)",
+    "en": "Quantum Historical Timing Pattern (QHTP Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 68,
+    "ar": "محرك كمومي للتفاعل اللحظي مع التحولات الاجتماعية الطارئة (QEST Engine - Quantum Emergency Social Trigger)",
+    "en": "Quantum Emergency Social Trigger (QEST Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 69,
+    "ar": "محرك التنبؤ الكمومي بالاحتياجات غير المعلنة للمستخدمين (QUNI Engine - Quantum Unspoken Needs Inference)",
+    "en": "Quantum Unspoken Needs Inference (QUNI Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 70,
+    "ar": "محرك التصنيف الكمومي لأنماط الشخصيات الإعلانية (QPT Engine - Quantum Personality Typing)",
+    "en": "Quantum Personality Typing (QPT Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 71,
+    "ar": "خريطة الذكاء الكمومي لتوقع سلوك السوق (QMI Engine - Quantum Market Intelligence)",
+    "en": "Quantum Market Intelligence (QMI Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 72,
+    "ar": "نظام التكامل الكمومي المؤسسي لمراقبة التأثير المجتمعي (QGIM Engine - Quantum Governmental Impact Monitor)",
+    "en": "Quantum Governmental Impact Monitor (QGIM Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 73,
+    "ar": "نظام التكامل الكمومي مع مراكز الأبحاث والجامعات (QRIA Engine - Quantum Research & Institutional Access)",
+    "en": "Quantum Research & Institutional Access (QRIA Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 74,
+    "ar": "نظام تقييم الأثر البيئي والإيكولوجي للحملات الرقمية (QEEE Engine - Quantum Eco-Effect Evaluator)",
+    "en": "Quantum Eco-Effect Evaluator (QEEE Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 75,
+    "ar": "نظام الاستجابة العصبية الكمومية الدقيقة للإعلانات (QNRE Engine - Quantum Neural Response Evaluator)",
+    "en": "Quantum Neural Response Evaluator (QNRE Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 76,
+    "ar": "محرك التعلم الذاتي الكمومي لسلوك المستخدم (QSL Engine - Quantum Self-Learning Engine)",
+    "en": "Quantum Self-Learning Engine (QSL Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 77,
+    "ar": "محرك الترجمة الكمومية الثقافية للحملات متعددة اللغات (QMLT Engine - Quantum Multilingual Localization & Translation)",
+    "en": "Quantum Multilingual Localization & Translation (QMLT Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 78,
+    "ar": "التكامل الكمومي مع منصات البث المباشر وتحسين الإعلانات اللحظية (QLBI Engine - Quantum Live Broadcast Integration)",
+    "en": "Quantum Live Broadcast Integration (QLBI Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 79,
+    "ar": "نظام تحليل الرنين الصوتي الإعلاني بالذكاء الكمومي (QARA Engine - Quantum Audio Resonance Analysis)",
+    "en": "Quantum Audio Resonance Analysis (QARA Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 80,
+    "ar": "نظام تحفيز السلوك الشرائي اللحظي بالمؤثرات الكمومية (QPTE Engine - Quantum Purchase Trigger Engine)",
+    "en": "Quantum Purchase Trigger Engine (QPTE Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 81,
+    "ar": "درع الوقاية من الاحتراق الذهني والإجهاد الرقمي (QBS Engine - Quantum Burnout Shield)",
+    "en": "Quantum Burnout Shield (QBS Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 82,
+    "ar": "نظام التحقق الكمومي من مصداقية الحملات والجهات المعلنة (QTVE Engine - Quantum Trust & Verification Engine)",
+    "en": "Quantum Trust & Verification Engine (QTVE Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 83,
+    "ar": "نظام حماية الملكية الفكرية الكمومي للإعلانات والمحتوى (QIPG Engine - Quantum IP Guard Engine)",
+    "en": "Quantum IP Guard Engine (QIPG Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 84,
+    "ar": "نظام تحليل الأثر السوسيولوجي والثقافي للإعلانات بالذكاء الكمومي (QSIA Engine - Quantum Sociocultural Impact Analyzer)",
+    "en": "Quantum Sociocultural Impact Analyzer (QSIA Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 85,
+    "ar": "نظام تحليل التأثير السياسي والانتخابي للإعلانات (QEIE Engine - Quantum Electoral Influence Evaluator)",
+    "en": "Quantum Electoral Influence Evaluator (QEIE Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 86,
+    "ar": "نظام كشف الحملات المموّلة المجهولة أو المضللة (QSCD Engine - Quantum Shadow Campaign Detector)",
+    "en": "Quantum Shadow Campaign Detector (QSCD Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 87,
+    "ar": "نظام الحماية الكمومية من التأثيرات النفسية السلبية (QPND Engine - Quantum Psychological Negativity Deflector)",
+    "en": "Quantum Psychological Negativity Deflector (QPND Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 88,
+    "ar": "نظام تقييم المشاهير وتصنيف الحملات الإعلانية حسب فعاليتهم (QCCR Engine - Quantum Celebrity Campaign Rating)",
+    "en": "Quantum Celebrity Campaign Rating (QCCR Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 89,
+    "ar": "نظام التنبؤ بالنجاح التجاري للإعلانات بالتحليل الكمومي (QCSP Engine - Quantum Commercial Success Predictor)",
+    "en": "Quantum Commercial Success Predictor (QCSP Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 90,
+    "ar": "نظام التحليل الكمومي لاستجابة السوق المحلي والدولي للإعلانات (QLMRE Engine - Quantum Local & Market Response Evaluator)",
+    "en": "Quantum Local & Market Response Evaluator (QLMRE Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 91,
+    "ar": "نظام اكتشاف التأثير غير المباشر للإعلانات على القرار الشرائي الأسري (QFHID Engine - Quantum Family Household Influence Detector)",
+    "en": "Quantum Family Household Influence Detector (QFHID Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 92,
+    "ar": "نظام تحليل أثر الإعلانات على تكوين الصورة الذهنية المجتمعية (QPCI Engine - Quantum Public Cognitive Influence)",
+    "en": "Quantum Public Cognitive Influence (QPCI Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 93,
+    "ar": "نظام تحليل الانحياز الثقافي أو الطبقي في الإعلانات (QCBI Engine - Quantum Cultural & Bias Inspector)",
+    "en": "Quantum Cultural & Bias Inspector (QCBI Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 94,
+    "ar": "نظام الحماية الاستباقية من التأثيرات النفسية الناتجة عن الإعلانات الخفية أو الغمر الحسي (QSHPI Engine - Quantum Subliminal & Haptic Protection Interface)",
+    "en": "Quantum Subliminal & Haptic Protection Interface (QSHPI Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 95,
+    "ar": "نظام مراقبة التأثيرات المتأخرة للإعلانات على السلوك الشرائي (QLIP Engine - Quantum Long-term Influence Predictor)",
+    "en": "Quantum Long-term Influence Predictor (QLIP Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 96,
+    "ar": "نظام قياس مستوى الإنهاك الإعلاني وتوقيته كموميًا (QAFE Engine - Quantum Ad Fatigue Evaluator)",
+    "en": "Quantum Ad Fatigue Evaluator (QAFE Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 97,
+    "ar": "نظام توقّع تغيّر سلوك الجمهور تجاه الإعلانات بناءً على سيناريوهات كمومية (QAFP Engine - Quantum Audience Foresight Predictor)",
+    "en": "Quantum Audience Foresight Predictor (QAFP Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 98,
+    "ar": "نظام توقع العائد على الاستثمار الإعلاني العام والمخصص (QROIPA Engine - Quantum Return on Investment Predictor for Advertising)",
+    "en": "Quantum Return on Investment Predictor for Advertising (QROIPA Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 99,
+    "ar": "نظام تقييم التناسق بين الإعلان والهوية البصرية والعلامة التجارية (QBAAC Engine - Quantum Brand Alignment & Aesthetic Consistency)",
+    "en": "Quantum Brand Alignment & Aesthetic Consistency (QBAAC Engine)",
+    "status": "specified"
+  },
+  {
+    "id": 100,
+    "ar": "نظام تحديد التباين الثقافي في استجابة الجمهور للإعلان حسب المنطقة أو الدولة (QCCAR Engine - Quantum Cultural Contrast Analysis by Region)",
+    "en": "Quantum Cultural Contrast Analysis by Region (QCCAR Engine)",
+    "status": "specified"
+  }
+]
